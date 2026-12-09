@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-09T14:51:01.955Z",
+  "timestamp": "2026-12-09T15:01:13.504Z",
   "stationsCount": 807,
   "damsCount": 50,
   "dohRoadsCount": 0,
   "cctvCount": 31,
   "dailyArchive": {
     "filename": "telemetry-2026-12-09.json.gz",
-    "sizeBytes": 110120,
+    "sizeBytes": 110082,
     "path": "/archive/telemetry-2026-12-09.json.gz"
   },
   "status": "success",
@@ -15,56 +15,56 @@
       "name": "สถานีโทรมาตรวัดระดับน้ำ",
       "agency": "สสน. (HII / ThaiWater)",
       "status": "UP",
-      "lastAttempt": "2026-12-09T14:51:01.955Z",
-      "lastSuccess": "2026-12-09T14:51:01.955Z",
+      "lastAttempt": "2026-12-09T15:01:13.504Z",
+      "lastSuccess": "2026-12-09T15:01:13.504Z",
       "count": 807
     },
     "dams": {
       "name": "ปริมาณน้ำในอ่างเก็บน้ำ/เขื่อน",
       "agency": "กฟผ. / สสน. (EGAT / HII)",
       "status": "UP",
-      "lastAttempt": "2026-12-09T14:51:01.955Z",
-      "lastSuccess": "2026-12-09T14:51:01.955Z",
+      "lastAttempt": "2026-12-09T15:01:13.504Z",
+      "lastSuccess": "2026-12-09T15:01:13.504Z",
       "count": 50
     },
     "dohRoads": {
       "name": "รายงานน้ำท่วมทางหลวง",
       "agency": "กรมทางหลวง (DOH)",
       "status": "UP",
-      "lastAttempt": "2026-12-09T14:51:01.955Z",
-      "lastSuccess": "2026-12-09T14:51:01.955Z",
+      "lastAttempt": "2026-12-09T15:01:13.504Z",
+      "lastSuccess": "2026-12-09T15:01:13.504Z",
       "count": 0
     },
     "cctv": {
       "name": "กล้อง CCTV ทางหลวงและจุดตรวจน้ำ",
       "agency": "กรมทางหลวง / กทม. / กรมชลฯ",
       "status": "UP",
-      "lastAttempt": "2026-12-09T14:51:01.955Z",
-      "lastSuccess": "2026-12-09T14:51:01.955Z",
+      "lastAttempt": "2026-12-09T15:01:13.504Z",
+      "lastSuccess": "2026-12-09T15:01:13.504Z",
       "count": 31
     },
     "openMeteo": {
       "name": "แบบจำลองพยากรณ์ ECMWF & GFS",
       "agency": "Open-Meteo Supercomputer",
-      "status": "DOWN",
-      "lastAttempt": "2026-12-09T14:51:01.955Z",
-      "lastSuccess": "2026-12-09T14:41:03.639Z",
-      "count": 0
+      "status": "UP",
+      "lastAttempt": "2026-12-09T15:01:13.504Z",
+      "lastSuccess": "2026-12-09T15:01:13.504Z",
+      "count": 7
     },
     "traffy": {
       "name": "รายงานแจ้งเหตุ Traffy Fondue (ทุกประเภทปัญหา)",
       "agency": "สวทช. / กรุงเทพมหานคร",
       "status": "UP",
-      "lastAttempt": "2026-12-09T14:51:01.955Z",
-      "lastSuccess": "2026-12-09T14:51:01.955Z",
+      "lastAttempt": "2026-12-09T15:01:13.504Z",
+      "lastSuccess": "2026-12-09T15:01:13.504Z",
       "count": 300
     },
     "tmdRadar": {
       "name": "เรดาร์ตรวจฝนตรวจสภาพอากาศ",
       "agency": "กรมอุตุนิยมวิทยา (TMD)",
       "status": "UP",
-      "lastAttempt": "2026-12-09T14:51:01.955Z",
-      "lastSuccess": "2026-12-09T14:51:01.955Z",
+      "lastAttempt": "2026-12-09T15:01:13.504Z",
+      "lastSuccess": "2026-12-09T15:01:13.504Z",
       "count": 13
     }
   }
