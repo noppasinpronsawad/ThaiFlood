@@ -1,5 +1,11 @@
 [
   {
+    "filename": "telemetry-2026-12-24.json.gz",
+    "date": "2026-12-24",
+    "sizeBytes": 155055,
+    "path": "/archive/telemetry-2026-12-24.json.gz"
+  },
+  {
     "filename": "telemetry-2026-12-23.json.gz",
     "date": "2026-12-23",
     "sizeBytes": 154639,
